@@ -1,70 +1,141 @@
 # 📊 Análise de Vendas da Confeitaria
 
-Este projeto tem como objetivo **analisar os dados de vendas de uma confeitaria**, identificando padrões de consumo, produtos de maior e menor desempenho e sazonalidades, a fim de propor estratégias que permitam **otimizar operações, reduzir desperdícios e aumentar a lucratividade** da pequena empresa.
+## 📌 Visão Geral
 
-Link do projeto: https://app.powerbi.com/view?r=eyJrIjoiNGY0ZTgzOGEtNTk0MS00MjcxLWEwMzItYzMwZTUyZTdmMDQ5IiwidCI6IjY1OWNlMmI4LTA3MTQtNDE5OC04YzM4LWRjOWI2MGFhYmI1NyJ9
+Este projeto apresenta uma análise de Business Analytics aplicada a uma pequena confeitaria, com o objetivo de transformar dados de vendas em informações para apoiar decisões relacionadas a faturamento, rentabilidade, portfólio, sazonalidade e planejamento comercial.
+
+A análise parte de uma perspectiva de negócio:
+
+**Quais fatores explicam o desempenho das vendas ?  
+Onde existem oportunidades para aumentar a eficiência e a lucratividade da operação?**
+
 ---
 
 ## 🎯 Contexto e Objetivos
 
-A confeitaria atua em um mercado competitivo e com margens de lucro sensíveis. Como todo negócio de alimentos, enfrenta desafios relacionados a:
+A confeitaria atua em um mercado competitivo, no qual decisões sobre estoque, portfólio, precificação e campanhas comerciais impactam diretamente a margem e o resultado financeiro.  
 
-- Gestão de estoque  
-- Sazonalidade da demanda  
-- Precificação  
-- Fidelização de clientes  
+A empresa possui dados históricos de vendas, mas precisa transformá-los em informações que permitam compreender:
 
-**Objetivo da análise:**  
-Interpretar os dados de vendas para identificar padrões de consumo, produtos mais rentáveis, períodos de maior demanda e oportunidades de melhoria.  
+✔️ Quais produtos mais contribuem para o faturamento?  
+✔️ Quais produtos apresentam maior margem?  
+✔️ Como o desempenho varia ao longo do tempo?  
+✔️ Existem padrões de sazonalidade?  
+✔️ Quais dias apresentam menor desempenho?  
+✔️ Onde existem oportunidades de crescimento e diversificação do portfólio?   
 
-Com base nisso, foram propostas ações para:  
-✔️ Otimizar operações  
-✔️ Reduzir desperdícios  
-✔️ Aumentar a eficiência do estoque  
-✔️ Fortalecer a lucratividade e a sustentabilidade  
+## 🔎 Perguntas de Negócio
 
----
+A análise foi estruturada a partir de quatro dimensões principais.
 
-## 🔍 Principais Descobertas
-
-- 📈 **Crescimento consistente** do faturamento ao longo dos anos.  
-- 📉 **Sazonalidade marcada**: queda entre **julho e setembro** e picos em **maio e junho**.  
-- 💰 **Margem média estável de 45%**, acima da média do setor.  
-- 💳 **Ticket médio de R$120**, reforçando posicionamento no segmento premium.  
-- 🎂 **Bolo de Chantilly Redondo**: maior contribuição para faturamento e ticket médio.  
-- 🥧 **Torta Salgada**: menor volume, mas **maior margem percentual**.  
-- 🍰 **Bolos representam 75%** das vendas totais.  
-- 🍬 Entre os doces, **beijinho, cajuzinho e brigadeiros** concentram mais de 50% das vendas.  
-- 📅 Queda significativa nas vendas às **segundas-feiras**.  
-
----
-
-## 🚀 Resultados e Impacto
-
-- **Solidez financeira**: margens e ticket médio consistentes reforçam a percepção de valor.  
-- **Planejamento estratégico**: sazonalidade permite organizar estoques e campanhas.  
-- **Carro-chefe**: importância do Bolo de Chantilly Redondo na fidelização de clientes.  
-- **Diversificação de receitas**: explorar potencial da Torta Salgada.  
-- **Inovação no portfólio**: oportunidade de lançar novos sabores de doces.  
-- **Campanhas semanais**: incentivo de consumo às segundas-feiras.  
+1. **Desempenho Comercial**  
+  Como o faturamento evoluiu ao longo do período?   
+  Qual é o ticket médio?  
+  Quais produtos e categorias concentram as vendas?  
+2. **Rentabilidade**  
+  Quais produtos apresentam maior margem?  
+  Produtos de maior faturamento também são os mais rentáveis?  
+  Existem produtos com baixo volume, mas alto potencial de margem?  
+3. **Demanda e Sazonalidade**  
+  Existem períodos de maior ou menor demanda?  
+  Quais meses e dias da semana apresentam melhor desempenho?  
+  Como a sazonalidade pode influenciar o planejamento?  
+4. **Portfólio**  
+  Existe concentração excessiva em determinadas categorias?  
+  Quais produtos podem representar oportunidades de crescimento?  
+  Onde existe potencial para diversificação das receitas?  
 
 ---
 
-## 🛠️ Metodologia
+## 📈 KPIs Analisados
 
-1. **Fonte de dados**: planilha Excel com registros de vendas.  
-2. **Processo ETL**: realizado com **Power Query no Power BI**, garantindo limpeza e consistência.  
-3. **Modelagem e métricas**: criadas com **DAX (Data Analysis Expressions)**.  
-4. **Visualizações interativas**: construídas em **Power BI**, aplicando storytelling com dados.  
+Os principais indicadores utilizados foram:  
+
+✔️ Faturamento  
+✔️ Ticket Médio  
+✔️ Margem Média  
+✔️ Volume de Vendas  
+✔️ Participação das Categorias no Faturamento 
+✔️ Desempenho por Produto  
+✔️ Desempenho por Período  
+✔️ Desempenho por Dia da Semana  
 
 ---
 
-## 📚 Desafios e Aprendizados
+## 💡 Principais Insights
 
-- Melhoria na **preparação e tratamento de dados** (ETL).  
-- Criação de **medidas e indicadores** por meio da modelagem em DAX.  
-- Desenvolvimento de **dashboards interativos** para comunicação clara e objetiva.  
-- Aplicação de **storytelling com dados**, transformando informações em **insights estratégicos**.  
+A análise identificou os seguintes padrões:
+
+  📈 Crescimento consistente do faturamento ao longo do período analisado.   
+  
+  📉 Sazonalidade relevante, com queda entre julho e setembro e picos de vendas em maio e junho.
+  
+  💰 Margem média de aproximadamente 45%, indicando boa capacidade de geração de margem. 
+  
+  💳 Ticket médio de R$ 120, indicando um posicionamento de maior valor agregado.  
+  
+  🎂 Bolo de Chantilly Redondo apresenta a maior contribuição para faturamento e ticket médio.  
+
+  🥧 Torta Salgada apresenta menor volume, porém maior margem percentual, indicando potencial para crescimento. 
+  
+  🍰 Bolos representam aproximadamente 75% das vendas, evidenciando uma concentração relevante do portfólio. 
+  
+  🍬 Entre os doces, beijinho, cajuzinho e brigadeiros concentram mais de 50% das vendas.  
+  
+  📅 Segundas-feiras apresentam queda significativa nas vendas, indicando uma oportunidade para ações comerciais específicas.  
+
+---
+
+## 🧠 Interpretação de Negócio
+
+Os dados mostram que alto faturamento e alta margem não necessariamente estão concentrados nos mesmos produtos.  
+
+Enquanto os bolos são responsáveis pela maior parte do volume de vendas, produtos como a Torta Salgada apresentam uma relação diferente entre volume e margem.  
+
+Esse comportamento sugere que decisões de portfólio não devem considerar apenas volume ou faturamento, mas também a contribuição para a rentabilidade.  
+
+Além disso, a identificação de períodos de maior e menor demanda permite antecipar decisões relacionadas a estoque, produção e campanhas comerciais.  
+
+---
+
+## 🚀 Recomendações de Negócio
+
+Com base nos insights encontrados, foram identificadas oportunidades de melhoria:
+
+📦 **Planejamento de Estoque e Produção**
+
+Utilizar os padrões sazonais para ajustar produção e estoque aos períodos de maior e menor demanda, reduzindo riscos de excesso e desperdício.
+
+🎯 **Gestão de Portfólio**
+
+Avaliar estratégias para ampliar a participação de produtos com maior margem, como a Torta Salgada, sem comprometer os produtos responsáveis pelo maior volume de vendas.
+
+📅 **Estratégia Comercial**
+
+Desenvolver campanhas específicas para períodos de menor desempenho, especialmente às segundas-feiras.
+
+🎂 **Gestão dos Produtos-Chave**
+
+Monitorar produtos responsáveis por grande parte do faturamento, reduzindo riscos associados à concentração excessiva do portfólio.
+
+📈 **Planejamento Sazonal**
+
+Antecipar campanhas, estoque e capacidade produtiva considerando os períodos historicamente mais fortes e mais fracos.
+
+## 🛠️ Solução Analítica
+Fonte de Dados  |  Excel  |  Tratamento e Preparação  |  Power Query  |  Limpeza e padronização dos dados  |  Tratamento de inconsistências  |  Preparação da base para análise
+Modelagem e Métricas  |  Power BI  |  DAX  |  Criação de KPIs e métricas de negócio  |  Visualização  |  Power BI  |  Dashboard interativo  |  Data Storytelling  |  Visualizações orientadas às perguntas de negócio
+
+## 🔄 Abordagem Analítica
+
+O projeto seguiu uma abordagem orientada à tomada de decisão:
+
+**Problema de Negócio → Perguntas de Negócio → KPIs → Análise → Insights → Recomendações**
+
+O objetivo não foi apenas construir um dashboard, mas utilizar os dados para identificar padrões, explicar o desempenho e direcionar possíveis ações de negócio.
+
+## 📊 Dashboard
+Link do projeto: https://app.powerbi.com/view?r=eyJrIjoiNGY0ZTgzOGEtNTk0MS00MjcxLWEwMzItYzMwZTUyZTdmMDQ5IiwidCI6IjY1OWNlMmI4LTA3MTQtNDE5OC04YzM4LWRjOWI2MGFhYmI1NyJ9
 
 ---
 
